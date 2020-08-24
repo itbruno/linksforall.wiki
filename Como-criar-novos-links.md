@@ -15,10 +15,7 @@ const links = [
 
     // cola aqui
 ```
-
-o `category_id` tem que ser o mesmo de uma das categorias já criadas.
-Então ficaria assim
-
+Então ficaria assim:
 ```js
 const links = [
     // copia daqui
@@ -38,3 +35,5 @@ const links = [
         icon: 'projects',
     },
 ```
+Agora basta editar o conteúdo entre aspas e você terá o link criado.
+Lembrando que o `category_id` tem que ser o mesmo de uma das categorias já criadas.
